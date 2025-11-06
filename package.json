@@ -1,0 +1,27 @@
+{
+  "name": "floautomate-ai-closer",
+  "version": "1.0.0",
+  "description": "AI-powered sales closer for FloAutomate - UK's leading AI automation company",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "ai",
+    "sales",
+    "automation",
+    "voice",
+    "openai",
+    "whisper",
+    "gpt",
+    "tts",
+    "floautomate"
+  ],
+  "author": "FloAutomate",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
